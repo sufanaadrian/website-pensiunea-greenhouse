@@ -81,7 +81,7 @@ export const business: BusinessConfig = {
   email: "office.greenhouse@gmail.com",
   address: "E.A. Bieltz 67",
   city: "Sibiu",
-  hours: "Luni–Duminică: 00:00–24:00",
+  hours: "De completat după confirmarea proprietarului",
   primaryColor: "#2d6a4f",
   businessType: "pension",
 
@@ -162,12 +162,20 @@ export const business: BusinessConfig = {
 
   faq: [
     {
+      question: "La ce oră este check-in și check-out?",
+      answer: "De completat după confirmarea proprietarului.",
+    },
+    {
+      question: "Este micul dejun inclus în tarif?",
+      answer: "De completat după confirmarea proprietarului.",
+    },
+    {
       question: "Acceptați animale de companie?",
       answer: "Da, pensiunea este pet friendly. Animalele de companie sunt binevenite.",
     },
     {
       question: "Există parcare la pensiune?",
-      answer: "Da, oferim parcare proprie gratuită pentru toți oaspeții.",
+      answer: "Da, oferim parcare proprie gratuită pentru toți oaspeților.",
     },
   ],
 
